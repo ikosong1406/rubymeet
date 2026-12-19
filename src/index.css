@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --color-navy-900: #0a1738;
+  --color-navy-800: #0e2150;
+  --color-navy-700: #142b63;
+  --color-ruby-600: #b0123c;
+  --color-ruby-500: #c81846;
+  --color-ruby-700: #8c0d2e;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-sans);
+  background: #f5f7fb;
+  color: #0a1738;
+}
+
+.font-display { font-family: var(--font-serif); }
+
+/* Hero sky gradient */
+.hero-sky {
+  background:
+    radial-gradient(120% 90% at 80% 10%, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0) 55%),
+    linear-gradient(180deg, #e9eefb 0%, #dfe7f8 40%, #f3f5fb 100%);
+}
+
+/* Ruby CTA glow */
+.ruby-glow {
+  box-shadow: 0 10px 30px -8px rgba(176, 18, 60, 0.55), inset 0 1px 0 rgba(255,255,255,0.25);
+}
+
+/* Phone tilt */
+.phone-tilt {
+  transform: rotate(8deg);
+  transform-origin: bottom center;
+}
+
+/* Soft float */
+@keyframes floaty {
+  0%, 100% { transform: rotate(8deg) translateY(0); }
+  50% { transform: rotate(8deg) translateY(-10px); }
+}
+.phone-float { animation: floaty 7s ease-in-out infinite; }
+
+/* Wavy divider masks */
+.wave-top {
+  position: absolute;
+  top: -1px; left: 0; right: 0;
+  height: 60px;
+  background: #f5f7fb;
+  clip-path: ellipse(75% 100% at 50% 0%);
+}
